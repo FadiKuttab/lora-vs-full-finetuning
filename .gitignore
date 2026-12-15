@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Colab downloads and report previews
+.DS_Store
+/raw_results/
+/tmp/
+
+/output/*.zip
+/reruns/
